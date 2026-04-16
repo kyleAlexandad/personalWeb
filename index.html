@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Weikun Zhang personal website featuring quantitative research, engineering work, and published arXiv research."
+  >
+  <title>Weikun Zhang | Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-glow page-glow-left" aria-hidden="true"></div>
+  <div class="page-glow page-glow-right" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="#top">W<span>Z</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#publication">Publication</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container reveal">
+      <div class="hero-copy">
+        <p class="kicker">University of Washington - B.S. in Mathematics</p>
+        <h1>Building practical ML systems for quantitative finance.</h1>
+        <p class="lead">
+          I am Weikun Zhang, a math student focused on quant research, machine learning, and applied AI engineering.
+        </p>
+        <ul class="quick-points">
+          <li>Quantitative research and forecasting pipelines</li>
+          <li>NLP and RAG systems for finance workflows</li>
+          <li>RL for arithmetic circuits and symbolic optimization</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#publication">See Published Work</a>
+          <a class="btn btn-outline" href="#contact">Work With Me</a>
+        </div>
+      </div>
+
+      <aside class="hero-visual">
+        <div class="portrait-frame">
+          <img
+            id="profilePhoto"
+            class="portrait-image"
+            src="profile.jpg"
+            alt="Portrait of Weikun Zhang"
+          >
+          <div id="portraitFallback" class="portrait-fallback">WZ</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">About</p>
+        <h2>Quick background</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="panel">
+          <h3>Education</h3>
+          <p class="meta">University of Washington | Sep 2022 - Jun 2026</p>
+          <p>Bachelor of Science in Mathematics</p>
+          <p class="compact-text">Focus: quantitative modeling, machine learning, and optimization.</p>
+          <p class="compact-text">
+            Core courses: Stochastic Process; Stochastic Calculus and Option Pricing; Numerical Analysis; Markov
+            Chain; Linear Optimization; plus ML/AI, software engineering, real analysis, and databases.
+          </p>
+        </article>
+        <article class="panel">
+          <h3>What I bring</h3>
+          <ul>
+            <li>Strong mathematics with practical engineering delivery</li>
+            <li>Hands-on ML modeling, validation, and backtesting</li>
+            <li>Reliable Python + SQL automation for production workflows</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Experience</p>
+        <h2>Internships</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-card">
+          <p class="meta">Sep 2025 - Present | Shanghai, China</p>
+          <h3>Quantitative Research Intern, Aegon-Industrial Fund Management</h3>
+          <ul>
+            <li>Built an end-to-end ROE forecasting pipeline: data, training, validation, and backtesting.</li>
+            <li>Improved out-of-sample performance with cross-validation and regularization.</li>
+            <li>Automated daily reports for research and portfolio teams using Python and SQL.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-card">
+          <p class="meta">Jun 2024 - Oct 2024 | Shanghai, China</p>
+          <h3>Software Engineer Intern, CIB Financial Technology Department</h3>
+          <ul>
+            <li>Built NLP + RAG tagging pipelines for investment research workflows.</li>
+            <li>Improved compliance response rate by 16% through model rule debugging.</li>
+            <li>Raised research information processing efficiency by 30%.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-card">
+          <p class="meta">Jul 2023 - Oct 2023 | Shanghai, China</p>
+          <h3>Software Engineer Intern, Tencent IEG</h3>
+          <ul>
+            <li>Created reusable Python scripts to reduce repetitive QA work.</li>
+            <li>Prepared JSON/CSV test data with SQL and regex support.</li>
+            <li>Executed and tracked 20+ functional tests in Jira.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Projects</p>
+        <h2>Selected research projects</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>RL for Arithmetic Circuits / Polynomial Factorization</h3>
+          <p class="meta">Core Member, UW Math AI Lab | Dec 2024 - Present</p>
+          <p>
+            Built an RL + GNN + MCTS framework with SymPy and PyTorch Geometric; reduced expression complexity by
+            10%-30%.
+          </p>
+        </article>
+        <article class="project-card">
+          <h3>Adversarial Attacks on Multi-Armed Bandits</h3>
+          <p class="meta">Individual Student Researcher | Jul 2024 - Apr 2025</p>
+          <p>
+            Built a simulation platform to benchmark ETC, UCB, and Thompson Sampling in adversarial, non-stationary
+            settings.
+          </p>
+        </article>
+        <article class="project-card">
+          <h3>Jane Street Quant Trading Competition</h3>
+          <p class="meta">Sep 2024 - Dec 2024</p>
+          <p>
+            Engineered alpha features with LightGBM/XGBoost and strict time-series validation; ranked top 10%
+            worldwide.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="achievements" class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Achievements</p>
+        <h2>Selected highlights</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="panel">
+          <h3>Jane Street Quant Trading Competition</h3>
+          <p class="meta">2024</p>
+          <p>Ranked in the top 10% globally among more than 10,000 participating teams.</p>
+        </article>
+        <article class="panel">
+          <h3>Measurable Internship Impact</h3>
+          <p class="meta">CIB Financial Technology Department</p>
+          <p>Improved compliance response rate by 16% and boosted information processing efficiency by 30%.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="publication" class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Published Work</p>
+        <h2>CircuitBuilder: From Polynomials to Circuits via Reinforcement Learning</h2>
+      </div>
+      <article class="publication-card">
+        <p class="meta">arXiv:2603.17075 | Submitted Mar 2026</p>
+        <p>
+          We frame arithmetic circuit discovery as a single-player RL problem and compare PPO+MCTS with SAC.
+          SAC performs strongly on simpler settings, while PPO+MCTS scales better to harder cases.
+        </p>
+        <p class="compact-text">Co-authored with collaborators from UW Math AI Lab and partner researchers.</p>
+        <div class="publication-actions">
+          <a class="btn btn-solid" href="https://arxiv.org/abs/2603.17075" target="_blank" rel="noreferrer noopener">View arXiv</a>
+          <a class="btn btn-outline" href="https://arxiv.org/pdf/2603.17075" target="_blank" rel="noreferrer noopener">Read PDF</a>
+        </div>
+      </article>
+      <figure class="research-figure publication-figure">
+        <img
+          id="circuitImage"
+          class="research-image"
+          src="efficient-circuit.png"
+          alt="Efficient and inefficient circuit structures"
+        >
+        <figcaption>Efficient vs. inefficient circuit structures from the arithmetic circuit research workflow.</figcaption>
+        <div id="circuitFallback" class="research-fallback">Circuit figure will appear here once the image is available.</div>
+      </figure>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Skills</p>
+        <h2>Technical toolkit</h2>
+      </div>
+      <div class="chips">
+        <span>Python</span>
+        <span>Java</span>
+        <span>JavaScript</span>
+        <span>SQL</span>
+        <span>MATLAB</span>
+        <span>PyTorch Geometric</span>
+        <span>LightGBM</span>
+        <span>XGBoost</span>
+        <span>Git</span>
+        <span>Tableau</span>
+        <span>Excel (VBA / Power Query)</span>
+        <span>React Native</span>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Contact</p>
+        <h2>Let's connect</h2>
+      </div>
+      <article class="contact-card">
+        <p>
+          Open to opportunities in quantitative research, machine learning engineering, and AI for finance.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:wz82@uw.edu">wz82@uw.edu</a>
+          <a href="mailto:kyle860077584@gmail.com">kyle860077584@gmail.com</a>
+          <a href="tel:+8618311366587">+86 183 1136 6587</a>
+          <a href="tel:+15039952534">+1 (503) 995-2534</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <button id="themeToggle" class="theme-toggle" aria-label="Switch color theme">Theme</button>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Weikun Zhang. GitHub Pages ready.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
